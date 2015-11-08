@@ -1,0 +1,2 @@
+Welcome to the ExploratoryDataAnalysis wiki!
+/Users/ervantmaksabedian/Documents/Data_Science_Specialization/ExploratoryDataAnalysis/plot1.png
